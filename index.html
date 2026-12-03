@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MyPortfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
     <header>
@@ -22,40 +24,224 @@
     </header>
     <main>
     <section id="Home">
-    <p>Hello, I'm</p>
-    <h1>Madhavi Jaddu</h1>
-    <h2>Aspiring Software Developer</h2>
-    </section>
+    <div class="home-content">
+        <p class="greeting">Hello, I'm</p>
+
+        <h1>Madhavi Jaddu</h1>
+
+        <h2>Aspiring Software Developer</h2>
+
+        <p class="description">
+            A Computer Science graduate passionate about
+            building user-friendly web applications and
+            solving real-world problems through technology.
+        </p>
+
+        <div class="home-buttons">
+            <a href="resume.pdf" target="_blank"
+               class="btn primary-btn">View Resume</a>
+
+            <a href="#Contact"
+               class="btn secondary-btn">Contact Me</a>
+        </div>
+
+        <div class="social-links">
+    <a href="https://github.com/madhavijaddu" target="_blank">
+        <i class="fa-brands fa-github"></i> GitHub
+    </a>
+
+    <a href="https://www.linkedin.com/in/madhavi-jaddu-5a3a1a2a6"
+       target="_blank">
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+    </a>
+</div>
+    </div>
+
+    <div class="home-image">
+        <img src="images/profile.jpg" alt="Madhavi Jaddu">
+    </div>
+</section>
     <section id="About">
-        <h2>About Me</h2>
-        <p></p>
-    </section>
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-content">
+        <p>
+            I am a Computer Science and Engineering graduate
+            with a specialization in Cybersecurity. I have a
+        strong interest in software development, emerging
+        technologies, and problem-solving.
+        </p>
+
+        <p>
+             I enjoy building practical applications, learning
+        new technologies, and continuously improving my
+        technical skills. My goal is to grow as a technology
+        professional, contribute to innovative software
+        solutions, and gain hands-on experience in the IT
+        industry.
+        </p>
+    </div>
+</section>
     <section id="Education">
-        <h2>Education Details</h2>
-    <!--we will plan a table or somenthing-->
-    </section>
+    <h2 class="section-title">Education</h2>
+
+    <div class="education-container">
+
+        <div class="education-card">
+            <h3>Bachelor of Technology</h3>
+            <h4>CSE - Cybersecurity</h4>
+            <p>Swarnandhra College of Engineering
+                and Technology</p>
+            <p class="year">2022 - 2026</p>
+            <span class="score">CGPA: 8.59</span>
+        </div>
+
+        <div class="education-card">
+            <h3>Intermediate</h3>
+            <h4>MPC</h4>
+            <p>Bhaskara Junior College</p>
+            <p class="year">2020 - 2022</p>
+            <span class="score">Percentage: 88.7%</span>
+        </div>
+
+    </div>
+</section>
     <section id="Skills">
-        <h2>Skills</h2>
-    <ul>
-        <li>Python</li>
-        <li>SQL</li>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-    </ul>
-    </section>
-    <section id="projects">
-        <h2>Projects</h2>
-    <!--we will plan something-->
-    </section>
-    <section>
-        <h2>Certificates</h2>
-    </section>
-    <Section id="Contact">
-        <h2>Contact</h2>
-    </Section>
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills-container">
+        <span>Python</span>
+        <span>MySQL</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>FastAPI</span>
+    </div>
+</section>
+   <section id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>Driver Sleep Detection and Alarm System</h3>
+
+            <p>
+                A real-time driver drowsiness detection
+                system that monitors eye closure and head
+                movements to trigger an alarm and improve
+                road safety.
+            </p>
+
+            <div class="project-tech">
+                <span>Python</span>
+                <span>OpenCV</span>
+                <span>Machine Learning</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <h3>AI-Powered Interview Preparation Platform</h3>
+
+            <p>
+                An AI-powered application designed to
+                provide personalized interview questions,
+                mock interviews and performance feedback.
+            </p>
+
+            <div class="project-tech">
+                <span>React</span>
+                <span>FastAPI</span>
+                <span>MySQL</span>
+                <span>Generative AI</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section id="Certificates">
+    <h2 class="section-title">Certificates</h2>
+
+    <div class="certificates-container">
+
+        <div class="certificate-item">
+            <div class="certificate-info">
+                <h3>Certified System Administrator</h3>
+                <p>ServiceNow</p>
+            </div>
+
+            <a href="https://drive.google.com/file/d/1n5mXj15vAKYdAaC2QBNy_747DhhX4Qu4/view"
+               target="_blank" rel="noopener noreferrer">
+                View Certificate
+            </a>
+        </div>
+
+        <div class="certificate-item">
+            <div class="certificate-info">
+                <h3>Data Analytics Job Simulation</h3>
+                <p>Deloitte</p>
+            </div>
+
+            <a href="https://drive.google.com/file/d/1mM63L6GKbsfgO6Eynjul6QkZXz_BHEpN/view"
+               target="_blank" rel="noopener noreferrer">
+                View Certificate
+            </a>
+        </div>
+
+        <div class="certificate-item">
+            <div class="certificate-info">
+                <h3>Real Time Applications Using Python Flask</h3>
+                <p>SOLETE</p>
+            </div>
+
+            <a href="https://drive.google.com/file/d/17k95cbHaMab_fm1g2BoYp_H9HnuO8p6K/view?usp=sharing"
+               target="_blank" rel="noopener noreferrer">
+                View Certificate
+            </a>
+        </div>
+
+    </div>
+</section>
+    
+    <section id="Contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-content">
+        <p>
+            I am open to entry-level IT opportunities,
+            professional connections and collaborations.
+            Feel free to reach out!
+        </p>
+
+        <div class="contact-links">
+             
+            <a href="mailto:madhavijaddu2005@gmail.com">
+                <i class="fa-solid fa-envelope"></i> 
+                Email
+            </a>
+            
+            <a href="https://www.linkedin.com/in/madhavi-jaddu-5a3a1a2a6"
+               target="_blank" rel="noopener noreferrer">
+               <i class="fa-brands fa-linkedin"></i> 
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/madhavijaddu"
+               target="_blank" rel="noopener noreferrer">
+               <i class="fa-brands fa-github"></i> 
+                GitHub
+            </a>
+        </div>
+
+        <p class="location">Andhra Pradesh, India</p>
+    </div>
+</section>
     </main>
-    <footer></footer>
+    <footer>
+    <p>&copy; 2026 Madhavi Jaddu. All rights reserved.</p>
+    <p>Designed and developed by Madhavi Jaddu.</p>
+</footer>
     <script src="script.js"></script>
 </body>
 </html>
